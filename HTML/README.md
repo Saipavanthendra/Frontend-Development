@@ -1,1 +1,14 @@
-#HTML
+# HTML Projects
+## 01. Personal Introduction
+
+A basic webpage using HTML headings and paragraphs.
+
+- [Source Code](./01-personal-introduction/)
+- [Live Demo](https://saipavanthendra.github.io/Frontend-Development/HTML/01-personal-introduction/)
+
+## 02. Blog Article
+
+A basic blog demonstrating HTML text formatting.
+
+- [Source Code](./02-blog-article/)
+- [Live Demo](https://saipavanthendra.github.io/Frontend-Development/HTML/02-blog-article/)
