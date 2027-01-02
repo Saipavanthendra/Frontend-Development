@@ -28,3 +28,19 @@ and nested HTML lists.
 
 - [Source Code](./04-restaurant-menu/)
 - [Live Demo](https://saipavanthendra.github.io/Frontend-Development/HTML/04-restaurant-menu/)
+
+## 05. College Timetable
+
+A college timetable demonstrating HTML tables,
+rowspan and colspan.
+
+- [Source Code](./05-college-timetable/)
+- [Live Demo](https://saipavanthendra.github.io/Frontend-Development/HTML/05-college-timetable/)
+
+## 06. News Website
+
+A news webpage demonstrating semantic HTML
+and internal navigation.
+
+- [Source Code](./06-news-website/)
+- [Live Demo](https://saipavanthendra.github.io/Frontend-Development/HTML/06-news-website/)
