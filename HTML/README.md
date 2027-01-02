@@ -20,3 +20,11 @@ lists and image captions.
 
 - [Source Code](./03-travel-destination/)
 - [Live Demo](https://saipavanthendra.github.io/Frontend-Development/HTML/03-travel-destination/)
+
+## 04. Restaurant Menu
+
+A restaurant menu demonstrating ordered, unordered
+and nested HTML lists.
+
+- [Source Code](./04-restaurant-menu/)
+- [Live Demo](https://saipavanthendra.github.io/Frontend-Development/HTML/04-restaurant-menu/)
